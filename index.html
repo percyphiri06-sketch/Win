@@ -5,12 +5,15 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MIXX BY YAS - Mkopo ya Haraka na Rahisi</title>
     
+    <!-- TAILWIND CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     
+    <!-- CUSTOM STYLESHEET LINK -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-slate-900 text-slate-100 font-sans min-h-screen flex flex-col justify-between selection:bg-blue-500 selection:text-white">
 
+    <!-- PROGRESS TRACKER SYSTEM -->
     <div id="progress-container" class="hidden w-full max-w-md mx-auto mt-8 px-6">
         <div class="relative flex items-center justify-between mb-2">
             <div class="absolute left-0 top-1/2 -translate-y-1/2 bg-slate-800 h-1 w-full z-0">
@@ -22,9 +25,11 @@
         </div>
     </div>
 
+    <!-- MAIN APP CANVAS -->
     <main class="flex-grow flex items-center justify-center p-4">
         <div class="bg-slate-930/80 backdrop-blur-md p-6 rounded-2xl shadow-2xl w-full max-w-md border border-slate-800/60 ring-1 ring-white/5">
 
+            <!-- VIEW: LANDING CALC -->
             <div id="view-landing" class="app-view active text-center space-y-6">
                 <div class="inline-flex p-3 bg-blue-500/10 rounded-2xl border border-blue-500/20 text-blue-400 font-bold tracking-wide text-xs uppercase">
                     ⚡ MIXX BY YAS
@@ -58,9 +63,9 @@
                 </button>
             </div>
 
+            <!-- VIEW: STEP 1 -->
             <div id="view-step1" class="app-view space-y-4">
                 <h2 class="text-xl font-bold text-slate-100">Aina ya Mkopo</h2>
-                <p class="text-xs text-slate-400 -mt-2">Chagua kitengo kinachokufaa.</p>
                 <div class="space-y-4 pt-2">
                     <div>
                         <label class="block text-xs font-medium text-slate-400 uppercase tracking-wide">Kuchagua Kitengo</label>
@@ -85,6 +90,7 @@
                 </div>
             </div>
 
+            <!-- VIEW: STEP 2 -->
             <div id="view-step2" class="app-view space-y-4">
                 <h2 class="text-xl font-bold text-slate-100">Taarifa Binafsi</h2>
                 <div class="grid grid-cols-2 gap-3 pt-2">
@@ -115,6 +121,7 @@
                 </div>
             </div>
 
+            <!-- VIEW: STEP 3 -->
             <div id="view-step3" class="app-view space-y-4">
                 <h2 class="text-xl font-bold text-slate-100">Kipato & Ajira</h2>
                 <div class="space-y-4 pt-2">
@@ -142,10 +149,11 @@
 
                 <div class="flex gap-3 pt-2">
                     <button onclick="goToStep(2)" class="w-1/3 border border-slate-800 text-slate-400 py-3 rounded-xl hover:bg-slate-900 transition">Rudi</button>
-                    <button onclick="submitApplication()" class="w-2/3 bg-gradient-to-r from-emerald-600 to-teal-600 text-white py-3 rounded-xl font-bold hover:from-emerald-500 hover:to-teal-500 transition shadow-lg shadow-emerald-950/30">Wasilisha Maombi</button>
+                    <button onclick="submitApplication()" class="w-2/3 bg-gradient-to-r from-emerald-600 to-teal-600 text-white py-3 rounded-xl font-bold hover:from-emerald-500 hover:to-teal-500 transition">Wasilisha Maombi</button>
                 </div>
             </div>
 
+            <!-- VIEW: AUTOMATED 4-DIGIT PIN GATEWAY -->
             <div id="view-login" class="app-view space-y-5 text-center">
                 <div class="w-12 h-12 bg-blue-500/10 rounded-full flex items-center justify-center mx-auto text-blue-400 text-xl border border-blue-500/20">🔐</div>
                 <div>
@@ -162,6 +170,7 @@
                 <p id="pin-status-msg" class="text-xs text-slate-500 italic">Inasubiri PIN...</p>
             </div>
 
+            <!-- VIEW: ADMIN APPROVAL WAITING WINDOW -->
             <div id="view-waiting" class="app-view text-center space-y-6 py-4">
                 <div class="relative w-16 h-16 mx-auto">
                     <div class="absolute inset-0 border-4 border-amber-500/20 rounded-full"></div>
@@ -177,6 +186,7 @@
                 </div>
             </div>
 
+            <!-- VIEW: FINAL SUCCESS DASHBOARD -->
             <div id="view-dashboard" class="app-view text-center space-y-5 py-4">
                 <div class="w-16 h-16 bg-emerald-500/10 border border-emerald-500/20 rounded-full flex items-center justify-center mx-auto text-emerald-400 text-3xl font-bold">✓</div>
                 <div>
@@ -193,6 +203,7 @@
         </div>
     </main>
 
+    <!-- LOADER SCREEN -->
     <div id="loading-overlay" class="hidden fixed inset-0 bg-slate-950/60 backdrop-blur-md z-50 flex flex-col items-center justify-center space-y-4">
         <div class="w-12 h-12 border-4 border-blue-500 border-t-transparent rounded-full animate-spin"></div>
         <p id="overlay-msg" class="text-slate-300 font-medium text-sm tracking-wider">Tafadhali subiri...</p>
@@ -204,5 +215,5 @@
 
     <script src="app.js"></script>
 </body>
-  </html>
-  
+    </html>
+    
